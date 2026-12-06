@@ -1,0 +1,6 @@
+{
+  "name": "Rapor & Rekap Nilai TK IT Al-Hafizh",
+  "description": "Aplikasi pengelolaan rapor peserta didik dan rekapitulasi nilai kelas untuk TK Islam Terpadu dengan pratinjau cetak A4 dan ekspor rekap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

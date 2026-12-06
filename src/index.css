@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Official A4 Report Card Typography */
+.rapor-sheet {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+.rapor-grade-cell {
+  background-color: #dcfce7;
+}
+
+/* Print Layout Rules */
+@page {
+  size: A4 portrait;
+  margin: 8mm 10mm;
+}
+
+@page landscape-recap {
+  size: A4 landscape;
+  margin: 6mm 7mm;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .recap-print-page {
+    page: landscape-recap;
+  }
+
+  .recap-excel-table {
+    font-size: 7.5px !important;
+  }
+
+  .recap-excel-table th,
+  .recap-excel-table td {
+    padding: 2px 3px !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .rapor-print-page {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    transform: none !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .rapor-print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .recap-print-area {
+    width: 100% !important;
+    overflow: visible !important;
+    border: none !important;
+  }
+}
